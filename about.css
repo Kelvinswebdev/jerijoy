@@ -7,7 +7,6 @@
 * {
   margin: 0;
   box-sizing: border-box;
-  overflow: hidden;
 
 }
 
@@ -743,139 +742,178 @@ button {
    WHO WE ARE
 ================================= */
 
+
+/* ==============================
+   WHO WE ARE - JERIJOY FRESHPOINT
+================================= */
+
 .who-we-are {
-  background: #ffffff;
-  padding: 100px 7%;
+  background: #f7f7f3;
+  padding: 110px 6%;
+  overflow: hidden;
 }
 
 .who-container {
-  max-width: 1280px;
-  margin: auto;
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
 }
 
-/* SECTION HEADING */
+/* TOP HEADING */
 
 .who-top {
-  max-width: 750px;
-  margin-bottom: 55px;
+  max-width: 760px;
+  margin-bottom: 65px;
+  font-size: 30px;
 }
 
 .who-label {
-  display: block;
-  color: #75816f;
+  display: inline-block;
+  color: #687b52;
   font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 1.5px;
-  margin-bottom: 20px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  margin-bottom: 22px;
 }
 
 .who-top h2 {
-  font-family: Georgia, serif;
-  font-size: clamp(36px, 4vw, 52px);
-  line-height: 1.18;
-  font-weight: 400;
-  letter-spacing: -1.2px;
-  color: #252d29;
+  font-family: inherit;
+  font-weight: 100;
+  line-height: 1.12;
+  letter-spacing: -2.5px;
+  color: #20241e;
   margin: 0;
 }
 
 .who-top h2 span {
-  color: #75866e;
+  display: block;
+  color: #75865e;
+  font-weight: 400;
+  margin-top: 5px;
 }
 
-/* MAIN CONTENT */
+/* CONTENT LAYOUT */
 
 .who-content {
   display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  gap: 75px;
+  grid-template-columns: 0.95fr 1.05fr;
   align-items: center;
+  gap: 85px;
 }
 
-.who-image {
-  height: 470px;
-  overflow: hidden;
-}
-
-.who-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: transform 0.6s ease;
-}
-
-.who-image:hover img {
-  transform: scale(1.025);
-}
-
-/* TEXT */
+/* TEXT CONTENT */
 
 .who-text {
-  padding: 10px 0;
+  max-width: 520px;
 }
 
 .who-small-heading {
   display: block;
-  font-size: 10px;
-  letter-spacing: 1.4px;
+  color: #75865e;
+  font-size: 11px;
   font-weight: 700;
-  color: #75816f;
-  margin-bottom: 22px;
-}
-
-.who-text p {
-  font-size: 14px;
-  line-height: 1.9;
-  color: #707670;
-  margin: 0 0 19px;
-}
-
-.who-text .who-intro {
-  font-family: Georgia, serif;
-  font-size: 23px;
-  line-height: 1.5;
-  color: #29332e;
+  letter-spacing: 2px;
+  text-transform: uppercase;
   margin-bottom: 24px;
 }
 
-/* SIGNOFF */
+.who-intro {
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1.55;
+  letter-spacing: -0.5px;
+  color: #252a22;
+  margin: 0 0 25px;
+}
+
+.who-text > p:not(.who-intro) {
+  color: #696e65;
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 400;
+  margin: 0 0 20px;
+}
+
+/* SIGN OFF */
 
 .who-signoff {
   display: flex;
   align-items: center;
-  gap: 13px;
-  margin-top: 32px;
+  gap: 14px;
+  margin-top: 35px;
 }
 
 .who-signoff span {
-  width: 30px;
-  height: 1px;
-  background: #75866e;
+  display: block;
+  width: 38px;
+  height: 2px;
+  flex-shrink: 0;
+  background: #82936a;
 }
 
 .who-signoff p {
-  font-size: 12px;
+  color: #333a2e;
+  font-size: 13px;
   font-weight: 600;
-  color: #39483d;
+  letter-spacing: 0.1px;
+  line-height: 1.6;
   margin: 0;
 }
 
-/* RESPONSIVE */
+/* IMAGE */
+
+.who-image {
+  width: 100%;
+  height: 540px;
+  position: relative;
+  overflow: hidden;
+  background: #e6e8df;
+}
+
+.who-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.7s ease;
+}
+
+.who-image:hover img {
+  transform: scale(1.035);
+}
+
+/* TABLET */
 
 @media (max-width: 900px) {
 
+  .who-we-are {
+    padding: 85px 5%;
+  }
+
   .who-content {
+    grid-template-columns: 1fr 1fr;
     gap: 40px;
   }
 
   .who-image {
-    height: 420px;
+    height: 480px;
+  }
+
+  .who-top {
+    margin-bottom: 50px;
+  }
+
+  .who-intro {
+    font-size: 20px;
   }
 
 }
 
-@media (max-width: 768px) {
+/* MOBILE */
+
+@media (max-width: 650px) {
 
   .who-we-are {
     padding: 70px 6%;
@@ -885,29 +923,278 @@ button {
     margin-bottom: 35px;
   }
 
+  .who-top h2 {
+    font-size: clamp(36px, 9vw, 48px);
+    letter-spacing: -1.8px;
+    line-height: 1.15;
+  }
+
   .who-content {
     grid-template-columns: 1fr;
-    gap: 32px;
+    gap: 35px;
+  }
+
+  .who-text {
+    max-width: 100%;
+  }
+
+  .who-intro {
+    font-size: 20px;
+    line-height: 1.5;
+  }
+
+  .who-text > p:not(.who-intro) {
+    font-size: 14px;
+    line-height: 1.85;
   }
 
   .who-image {
-    height: 360px;
+    height: 380px;
+    order: -1;
   }
 
-  .who-text .who-intro {
-    font-size: 21px;
+  .who-signoff {
+    margin-top: 28px;
   }
 
 }
 
-@media (max-width: 480px) {
-
-  .who-top h2 {
-    font-size: 36px;
-  }
+@media (max-width: 400px) {
 
   .who-image {
-    height: 290px;
+    height: 300px;
   }
 
+  .who-top h2 {
+    font-size: 35px;
+  }
+
+}
+
+
+
+
+/* MISSION & VISION */
+.jerijoy-purpose {
+  padding: 0px 6%;
+  background: #60605f;
+  overflow: hidden;
+}
+
+.purpose-container {
+  max-width: 1240px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 50px;
+}
+
+/* IMAGE COMPOSITION */
+.purpose-image {
+  position: relative;
+  min-height: 650px;
+  padding-right: 65px;
+  padding-bottom: 55px;
+}
+
+.purpose-main-image {
+  width: 100%;
+  height: 590px;
+  object-fit: cover;
+  display: block;
+  border-radius: 2px;
+}
+
+.purpose-small-image {
+  position: absolute;
+  width: 48%;
+  height: 260px;
+  right: 0;
+  bottom: 0;
+  border: 10px solid #f5f5f0;
+  overflow: hidden;
+}
+
+.purpose-small-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.8s ease;
+}
+
+.purpose-small-image:hover img {
+  transform: scale(1.07);
+}
+
+.purpose-image-caption {
+  position: absolute;
+  left: 25px;
+  bottom: 80px;
+  background: #263126;
+  color: white;
+  padding: 17px 23px;
+}
+
+.purpose-image-caption span {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #bdc9ad;
+}
+
+.purpose-image-caption p {
+  font-size: 13px;
+  margin: 7px 0 0;
+}
+
+/* TEXT CONTENT */
+.purpose-content {
+  max-width: 520px;
+}
+
+.purpose-label {
+  display: block;
+  color: #75865e;
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  margin-bottom: 22px;
+}
+
+.purpose-content > h2 {
+  font-size: clamp(36px, 4vw, 55px);
+  line-height: 1.12;
+  font-weight: 500;
+  letter-spacing: -1.8px;
+  color: #242920;
+  margin: 0 0 55px;
+}
+
+.purpose-content > h2 span {
+  color: #75865e;
+  display: block;
+}
+
+.purpose-index {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #78866c;
+}
+
+.purpose-block h3 {
+  font-size: 21px;
+  font-weight: 500;
+  color: #252a22;
+  margin: 13px 0;
+}
+
+.purpose-block p {
+  font-size: 14px;
+  line-height: 1.9;
+  color: #696e65;
+  margin: 0;
+}
+
+.purpose-divider {
+  height: 1px;
+  background: #d9ddd3;
+  margin: 35px 0;
+}
+
+.purpose-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 38px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid #75865e;
+  color: #30382a;
+  text-decoration: none;
+  font-size: 13px;
+  transition: gap 0.3s ease;
+}
+
+.purpose-link:hover {
+  gap: 38px;
+}
+
+/* SCROLL REVEAL */
+.purpose-image,
+.purpose-content {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity 0.9s ease, transform 0.9s ease;
+}
+
+.purpose-image {
+  transform: translateX(-35px);
+}
+
+.purpose-content {
+  transform: translateX(35px);
+}
+
+.purpose-image.is-visible,
+.purpose-content.is-visible {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .purpose-container {
+    grid-template-columns: 1fr;
+    gap: 65px;
+  }
+
+  .purpose-image {
+    max-width: 650px;
+    width: 100%;
+  }
+
+  .purpose-content {
+    max-width: 650px;
+  }
+}
+
+@media (max-width: 600px) {
+  .jerijoy-purpose {
+    padding: 75px 6%;
+  }
+
+  .purpose-image {
+    min-height: 460px;
+    padding-right: 35px;
+    padding-bottom: 40px;
+  }
+
+  .purpose-main-image {
+    height: 420px;
+  }
+
+  .purpose-small-image {
+    height: 175px;
+    width: 48%;
+    border-width: 7px;
+  }
+
+  .purpose-image-caption {
+    left: 10px;
+    bottom: 55px;
+    padding: 12px 15px;
+  }
+
+  .purpose-content > h2 {
+    margin-bottom: 40px;
+  }
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+  .purpose-image,
+  .purpose-content {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
