@@ -17,3 +17,8 @@ const purposeObserver = new IntersectionObserver((entries) => {
 purposeElements.forEach((element) => {
   purposeObserver.observe(element);
 });
+
+
+
+// ########################################################
+
