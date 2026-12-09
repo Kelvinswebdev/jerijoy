@@ -58,161 +58,253 @@
 <body>
 
 
-  
-
-<header class="header">
-
-  <!-- TOP BAR -->
-  <div class="topbar">
-    <a href="https://linkedin.com" aria-label="LinkedIn">in</a>
-
-    <div class="topbar-right">
-      <a href="tel:+233247887766">☎   +233 0000000000</a>
-      <span>● Accra, Ghana</span>
-      <a href="mailto:sales@megamine.com">✉ jerijoyfreshfoods@gmail.com</a>
-    </div>
-  </div>
 
 
-<!-- MAIN NAVBAR -->
-<nav class="navbar">
-
-  <div class="nav-left">
-    <a href="index.html" class="logo">
-      <img src="pics/jerijoy-logo-horizontal-600x161 (1).webp"
-           alt="Jerijoy Cold Stores">
-    </a>
-  </div>
-
-  <div class="nav-right" id="nav-right">
-
-    <button class="mobile-close" id="mobile-close"
-            aria-label="Close menu">✕</button>
-
-    <!-- PRODUCTS -->
-    <div class="nav-item">
-      <button class="nav-link dropdown-toggle"
-              aria-expanded="false">
-        Our Products
-      </button>
-
-      <div class="mega-menu">
-
-        <div class="mega-heading">
-          <span>OUR PRODUCT RANGE</span>
-          <h2>Quality frozen foods<br>you can count on.</h2>
-          <p>
-            Discover our selection of quality frozen meat,
-            poultry, fish and seafood, carefully sourced
-            to meet your everyday and business needs.
-          </p>
-          <a href="products.html">Explore all products ↗</a>
+  <header class="site-header" id="siteHeader">
+    <!-- Top Dark Green Utility Bar -->
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <div class="top-social">
+          <a href="#" aria-label="LinkedIn" class="social-link">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
         </div>
-
-        <div class="solutions-grid">
-
-          <a href="meat.html" class="solution">
-            <img src="pics/frozen-meat.jpg" alt="Frozen meat">
-            <div>
-              <h3>Frozen Meat</h3>
-              <p>Quality beef, pork and other carefully selected meat products.</p>
-            </div>
+        <div class="top-contact">
+          <a href="tel:+233000000000" class="contact-item">
+            <i class="fa-solid fa-phone-volume"></i>
+            <span>+233 0000000000</span>
           </a>
-
-          <a href="poultry.html" class="solution">
-            <img src="pics/poultry.jpg" alt="Frozen poultry">
-            <div>
-              <h3>Poultry Products</h3>
-              <p>Quality chicken and other frozen poultry products.</p>
-            </div>
+          <span class="contact-item location">
+            <span class="dot">&bull;</span>
+            <span>Accra, Ghana</span>
+          </span>
+          <a href="mailto:jerijoyfreshfoods@gmail.com" class="contact-item">
+            <i class="fa-regular fa-envelope"></i>
+            <span>jerijoyfreshfoods@gmail.com</span>
           </a>
-
-          <a href="fish.html" class="solution">
-            <img src="pics/fish.jpg" alt="Frozen fish">
-            <div>
-              <h3>Frozen Fish</h3>
-              <p>A selection of frozen fish products for different needs.</p>
-            </div>
-          </a>
-
-          <a href="seafood.html" class="solution">
-            <img src="pics/seafood.jpg" alt="Frozen seafood">
-            <div>
-              <h3>Seafood</h3>
-              <p>Quality seafood selections for homes and businesses.</p>
-            </div>
-          </a>
-
-          <a href="frozen-foods.html" class="solution">
-            <img src="pics/frozen-foods.jpg" alt="Frozen food products">
-            <div>
-              <h3>Other Frozen Foods</h3>
-              <p>Convenient frozen food options for everyday use.</p>
-            </div>
-          </a>
-
-          <a href="bulk-orders.html" class="solution">
-            <img src="pics/bulk-orders.jpg" alt="Bulk frozen food supply">
-            <div>
-              <h3>Bulk Orders</h3>
-              <p>Flexible supply options for businesses and bulk buyers.</p>
-            </div>
-          </a>
-
         </div>
       </div>
     </div>
 
-    <!-- WHO WE SERVE -->
-    <div class="nav-item">
-      <button class="nav-link dropdown-toggle"
-              aria-expanded="false">
-        Who We Serve
-      </button>
+    <!-- Main White Navigation Bar -->
+    <nav class="main-nav" aria-label="Main Navigation">
+      <div class="container nav-inner">
+        <!-- Brand Logo (Left) -->
+        <a href="#home" class="brand-logo">
+          <!-- Replace .logo-placeholder with <img src="logo.png" alt="Jerijoy Fresh Point"> when ready -->
+          <div class="logo-placeholder">
+            <span class="logo-emblem">
+              <i class="fa-solid fa-snowflake"></i>
+            </span>
+            <div class="logo-text">
+              <span class="logo-title">JERIJOY</span>
+              <span class="logo-subtitle">FRESH POINT</span>
+            </div>
+          </div>
+        </a>
 
-      <div class="dropdown-menu">
-        <a href="households.html">Households</a>
-        <a href="restaurants.html">Restaurants & Caterers</a>
-        <a href="hotels.html">Hotels & Hospitality</a>
-        <a href="retailers.html">Retailers & Resellers</a>
-        <a href="businesses.html">Businesses & Institutions</a>
+        <!-- Desktop & Mobile Navigation Menu -->
+        <div class="nav-menu" id="navMenu">
+          <ul class="nav-links">
+            <!-- Home -->
+            <li class="nav-item">
+              <a href="#home" class="nav-link active-link">Home</a>
+            </li>
+
+            <!-- Cold Store & Products (Dropdown) -->
+            <li class="nav-item has-dropdown">
+              <button type="button" class="nav-link dropdown-toggle" aria-expanded="false">
+                Cold Store &amp; Products
+                <i class="fa-solid fa-chevron-down chevron-icon"></i>
+              </button>
+              <ul class="dropdown-menu">
+                <li>
+                  <a href="#poultry-meats" class="dropdown-link">
+                    <span class="dropdown-icon"><i class="fa-solid fa-drumstick-bite"></i></span>
+                    <div class="dropdown-text">
+                      <strong>Poultry &amp; Meats</strong>
+                      <span>Chicken, Beef, Pork, Mutton &amp; more</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="#seafood-fish" class="dropdown-link">
+                    <span class="dropdown-icon"><i class="fa-solid fa-fish"></i></span>
+                    <div class="dropdown-text">
+                      <strong>Seafood &amp; Fish</strong>
+                      <span>Fresh-frozen mackerel, tilapia &amp; prawns</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="#bulk-wholesale" class="dropdown-link">
+                    <span class="dropdown-icon"><i class="fa-solid fa-boxes-stacked"></i></span>
+                    <div class="dropdown-text">
+                      <strong>Bulk / Wholesale Orders</strong>
+                      <span>Carton deals for hotels, eateries &amp; retailers</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="#cold-storage-rental" class="dropdown-link">
+                    <span class="dropdown-icon"><i class="fa-solid fa-temperature-low"></i></span>
+                    <div class="dropdown-text">
+                      <strong>Cold Storage Rental</strong>
+                      <span>Commercial blast-freezer &amp; chiller space</span>
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </li>
+
+            <!-- Our Farms (Dropdown) -->
+            <li class="nav-item has-dropdown">
+              <button type="button" class="nav-link dropdown-toggle" aria-expanded="false">
+                Our Farms
+                <i class="fa-solid fa-chevron-down chevron-icon"></i>
+              </button>
+              <ul class="dropdown-menu">
+                <li>
+                  <a href="#livestock-rearing" class="dropdown-link">
+                    <span class="dropdown-icon"><i class="fa-solid fa-tractor"></i></span>
+                    <div class="dropdown-text">
+                      <strong>Livestock Rearing</strong>
+                      <span>Poultry, Cattle, Pigs, Goats &amp; Sheep</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="#live-animal-sales" class="dropdown-link">
+                    <span class="dropdown-icon"><i class="fa-solid fa-cow"></i></span>
+                    <div class="dropdown-text">
+                      <strong>Live Animal Sales</strong>
+                      <span>Breeding stock, festive &amp; event orders</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="#farming-standards" class="dropdown-link">
+                    <span class="dropdown-icon"><i class="fa-solid fa-shield-heart"></i></span>
+                    <div class="dropdown-text">
+                      <strong>Farming Standards &amp; Biosecurity</strong>
+                      <span>Veterinary care, feed quality &amp; hygiene</span>
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </li>
+
+            <!-- About Us (Dropdown) -->
+            <li class="nav-item has-dropdown">
+              <button type="button" class="nav-link dropdown-toggle" aria-expanded="false">
+                About Us
+                <i class="fa-solid fa-chevron-down chevron-icon"></i>
+              </button>
+              <ul class="dropdown-menu dropdown-menu-sm">
+                <li>
+                  <a href="#our-story" class="dropdown-link">
+                    <span class="dropdown-icon"><i class="fa-solid fa-seedling"></i></span>
+                    <div class="dropdown-text">
+                      <strong>Our Story</strong>
+                      <span>Our farm-to-freezer journey in Ghana</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="#quality-hygiene" class="dropdown-link">
+                    <span class="dropdown-icon"><i class="fa-solid fa-award"></i></span>
+                    <div class="dropdown-text">
+                      <strong>Quality &amp; Hygiene</strong>
+                      <span>Cold-chain safety &amp; handling protocols</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="#facilities" class="dropdown-link">
+                    <span class="dropdown-icon"><i class="fa-solid fa-warehouse"></i></span>
+                    <div class="dropdown-text">
+                      <strong>Facilities</strong>
+                      <span>Tour our farms &amp; cold storage hubs</span>
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </li>
+
+            <!-- Contact / Locations -->
+            <li class="nav-item">
+              <a href="#contact-locations" class="nav-link">Contact / Locations</a>
+            </li>
+          </ul>
+
+          <!-- Primary CTA Button (Far Right) -->
+          <div class="nav-cta">
+            <button type="button" class="btn-cta" id="openOrderModal">
+              <span>Order Now / Request a Quote</span>
+              <span class="arrow-icon">&#8599;</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
       </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Backdrop Overlay -->
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- Demo Hero Section -->
+  <main class="demo-hero" id="home">
+    <div class="container hero-content">
+      <span class="hero-badge">Farm-to-Freezer Supply Chain</span>
+      <h1>Fresh From Our Farms, Preserved at Peak Quality</h1>
+      <p>
+        Explore our integrated cold store products, livestock rearing operations, wholesale supply, and cold-chain storage services across Accra and beyond.
+      </p>
     </div>
+  </main>
 
-    <!-- ABOUT -->
-    <a href="about.html" class="nav-link">About Us</a>
-
-    <!-- CONTACT -->
-    <a href="contact.html" class="nav-link">Contact Us</a>
-
-    <!-- CTA -->
-    <a href="contact.html" class="nav-button">
-      Make an Enquiry <span>↗</span>
-    </a>
-
-    <!-- MOBILE CONTACT DETAILS -->
-    <div class="mobile-contact">
-      <p>LET'S TALK</p>
-      <a href="mailto:YOUR-EMAIL">YOUR-EMAIL</a>
-      <a href="tel:YOUR-PHONE">Call our team ↗</a>
+  <!-- Order / Quote Modal -->
+  <div class="modal-backdrop" id="orderModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h2 id="modalTitle">Order Now / Request a Quote</h2>
+        <button type="button" class="modal-close" id="closeOrderModal" aria-label="Close modal">&times;</button>
+      </div>
+      <form class="modal-form" id="orderForm">
+        <div class="form-group">
+          <label for="customerType">I am ordering as a:</label>
+          <select id="customerType" required>
+            <option value="retail">Individual / Household Buyer (Retail)</option>
+            <option value="wholesale">Restaurant, Hotel, or Retailer (Wholesale)</option>
+            <option value="livestock">Live Animal / Breeding Stock Buyer</option>
+            <option value="storage">Business Seeking Cold Storage Rental</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="fullName">Full Name / Business Name</label>
+          <input type="text" id="fullName" placeholder="e.g. Kwame Mensah / Golden Fork Kitchen" required />
+        </div>
+        <div class="form-group">
+          <label for="phoneNumber">Phone / WhatsApp Number</label>
+          <input type="tel" id="phoneNumber" placeholder="+233 XX XXX XXXX" required />
+        </div>
+        <div class="form-group">
+          <label for="orderDetails">Products or Services Needed</label>
+          <textarea id="orderDetails" rows="3" placeholder="List frozen cuts, carton quantities, live animals, or storage requirements..." required></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Submit Request</button>
+        <p class="form-feedback" id="formFeedback"></p>
+      </form>
     </div>
-
   </div>
 
-  <!-- MOBILE MENU BUTTON -->
-  <button class="menu-toggle" id="menu-toggle"
-          aria-label="Open menu"
-          aria-expanded="false"
-          aria-controls="nav-right">
-    <span></span>
-    <span></span>
-  </button>
-
-</nav>
-
-  <div class="overlay" id="overlay"></div>
-
-</header>
 
 
 
