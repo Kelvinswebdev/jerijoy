@@ -690,7 +690,7 @@ a.contact-item:hover {
 }
 
 .about-hero-image {
-  background-image: url("pics/mining-conveyor-belt.avif");
+  background-image: url("pics/cattle.jpg");
   background-position: center;
   background-size: cover;
   filter: saturate(.75);
