@@ -267,7 +267,7 @@ a.contact-item:hover {
   display: flex;
   align-items: flex-start;
   gap: 12px;
-  padding: 10px 12px;
+  /* padding: 10px 12px; */
   border-radius: 10px;
   text-decoration: none;
   transition: var(--transition);
