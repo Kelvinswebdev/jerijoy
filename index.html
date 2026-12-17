@@ -107,8 +107,29 @@
         <div class="nav-menu" id="navMenu">
           <ul class="nav-links">
             <!-- Home -->
-            <li class="nav-item">
+            <!-- <li class="nav-item">
               <a href="#home" class="nav-link active-link">Home</a>
+            </li> -->
+
+                        <!-- About Us (Dropdown) -->
+            <li class="nav-item has-dropdown">
+              <button type="button" class="nav-link dropdown-toggle" aria-expanded="false">
+                About Us
+                <i class="fa-solid fa-chevron-down chevron-icon"></i>
+              </button>
+              <ul class="dropdown-menu dropdown-menu-sm">
+                <li>
+                  <a href="about.html" class="dropdown-link">
+                    <span class="dropdown-icon"><i class="fa-solid fa-seedling"></i></span>
+                    <div class="dropdown-text">
+                      <strong>Our Story</strong>
+                      <span>Our farm-to-freezer journey in Ghana</span>
+                    </div>
+                  </a>
+                </li>
+               
+                
+              </ul>
             </li>
 
             <!-- Cold Store & Products (Dropdown) -->
@@ -119,7 +140,7 @@
               </button>
               <ul class="dropdown-menu">
                 <li>
-                  <a href="poultryandmeat.html" class="dropdown-link">
+                  <a href="livestock.html" class="dropdown-link">
                     <span class="dropdown-icon"><i class="fa-solid fa-drumstick-bite"></i></span>
                     <div class="dropdown-text">
                       <strong>Poultry &amp; Meats</strong>
@@ -160,87 +181,24 @@
             <!-- Our Farms (Dropdown) -->
             <li class="nav-item has-dropdown">
               <button type="button" class="nav-link dropdown-toggle" aria-expanded="false">
-                Our Farms
+                <a href="about.html">who we serve</a>
                 <i class="fa-solid fa-chevron-down chevron-icon"></i>
               </button>
-              <ul class="dropdown-menu">
-                <li>
-                  <a href="#livestock-rearing" class="dropdown-link">
-                    <span class="dropdown-icon"><i class="fa-solid fa-tractor"></i></span>
-                    <div class="dropdown-text">
-                      <strong>Livestock Rearing</strong>
-                      <span>Poultry, Cattle, Pigs, Goats &amp; Sheep</span>
-                    </div>
-                  </a>
-                </li>
-                <li>
-                  <a href="#live-animal-sales" class="dropdown-link">
-                    <span class="dropdown-icon"><i class="fa-solid fa-cow"></i></span>
-                    <div class="dropdown-text">
-                      <strong>Live Animal Sales</strong>
-                      <span>Breeding stock, festive &amp; event orders</span>
-                    </div>
-                  </a>
-                </li>
-                <li>
-                  <a href="#farming-standards" class="dropdown-link">
-                    <span class="dropdown-icon"><i class="fa-solid fa-shield-heart"></i></span>
-                    <div class="dropdown-text">
-                      <strong>Farming Standards &amp; Biosecurity</strong>
-                      <span>Veterinary care, feed quality &amp; hygiene</span>
-                    </div>
-                  </a>
-                </li>
-              </ul>
+              
             </li>
 
-            <!-- About Us (Dropdown) -->
-            <li class="nav-item has-dropdown">
-              <button type="button" class="nav-link dropdown-toggle" aria-expanded="false">
-                About Us
-                <i class="fa-solid fa-chevron-down chevron-icon"></i>
-              </button>
-              <ul class="dropdown-menu dropdown-menu-sm">
-                <li>
-                  <a href="about.html" class="dropdown-link">
-                    <span class="dropdown-icon"><i class="fa-solid fa-seedling"></i></span>
-                    <div class="dropdown-text">
-                      <strong>Our Story</strong>
-                      <span>Our farm-to-freezer journey in Ghana</span>
-                    </div>
-                  </a>
-                </li>
-                <li>
-                  <a href="#quality-hygiene" class="dropdown-link">
-                    <span class="dropdown-icon"><i class="fa-solid fa-award"></i></span>
-                    <div class="dropdown-text">
-                      <strong>Quality &amp; Hygiene</strong>
-                      <span>Cold-chain safety &amp; handling protocols</span>
-                    </div>
-                  </a>
-                </li>
-                <li>
-                  <a href="#facilities" class="dropdown-link">
-                    <span class="dropdown-icon"><i class="fa-solid fa-warehouse"></i></span>
-                    <div class="dropdown-text">
-                      <strong>Facilities</strong>
-                      <span>Tour our farms &amp; cold storage hubs</span>
-                    </div>
-                  </a>
-                </li>
-              </ul>
-            </li>
+
 
             <!-- Contact / Locations -->
             <li class="nav-item">
-              <a href="#contact-locations" class="nav-link">Contact / Locations</a>
+              <a href="#contact-locations" class="nav-link">Contact</a>
             </li>
           </ul>
 
           <!-- Primary CTA Button (Far Right) -->
           <div class="nav-cta">
             <button type="button" class="btn-cta" id="openOrderModal">
-              <span>Order Now / Request a Quote</span>
+              <span>Request a Quote</span>
               <span class="arrow-icon">&#8599;</span>
             </button>
           </div>
