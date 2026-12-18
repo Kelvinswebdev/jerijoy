@@ -39,6 +39,12 @@ body {
   padding: 10px 24px;
 }
 
+#whowearelink{
+  color: rgb(37, 37, 37);
+  text-decoration: none;
+  
+}
+
 /* ========================
    1. TOP UTILITY BAR
 ======================== */

@@ -217,6 +217,40 @@
 
     <!-- Mobile Backdrop Overlay -->
   <div class="nav-overlay" id="navOverlay"></div>
+    <!-- Order / Quote Modal -->
+  <div class="modal-backdrop" id="orderModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h2 id="modalTitle">Order Now / Request a Quote</h2>
+        <button type="button" class="modal-close" id="closeOrderModal" aria-label="Close modal">&times;</button>
+      </div>
+      <form class="modal-form" id="orderForm">
+        <div class="form-group">
+          <label for="customerType">I am ordering as a:</label>
+          <select id="customerType" required>
+            <option value="retail">Individual / Household Buyer (Retail)</option>
+            <option value="wholesale">Restaurant, Hotel, or Retailer (Wholesale)</option>
+            <option value="livestock">Live Animal / Breeding Stock Buyer</option>
+            <option value="storage">Business Seeking Cold Storage Rental</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="fullName">Full Name / Business Name</label>
+          <input type="text" id="fullName" placeholder="e.g. Kwame Mensah / Golden Fork Kitchen" required />
+        </div>
+        <div class="form-group">
+          <label for="phoneNumber">Phone / WhatsApp Number</label>
+          <input type="tel" id="phoneNumber" placeholder="+233 XX XXX XXXX" required />
+        </div>
+        <div class="form-group">
+          <label for="orderDetails">Products or Services Needed</label>
+          <textarea id="orderDetails" rows="3" placeholder="List frozen cuts, carton quantities, live animals, or storage requirements..." required></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Submit Request</button>
+        <p class="form-feedback" id="formFeedback"></p>
+      </form>
+    </div>
+  </div>
 
 
   <!-- ==============================
