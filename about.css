@@ -104,6 +104,11 @@ a.contact-item:hover {
 /* ========================
    2. MAIN NAVBAR
 ======================== */
+
+#whowearelink{
+  color: gray;
+  
+}
 .site-header {
   position: sticky;
   top: 0;
