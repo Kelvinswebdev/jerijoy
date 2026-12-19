@@ -658,9 +658,15 @@ a.contact-item:hover {
 }
 
 
+main{
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+
 .banner{
     height: 400px;
-    background-image: url("pics/beef.jpg");
+    background-image: url("pics/chicken2.jpg");
     background-repeat: no-repeat;
     background-size: cover;
     display: flex;
