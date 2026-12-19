@@ -658,10 +658,7 @@ a.contact-item:hover {
 }
 
 
-main{
-  max-width: 1100px;
-  margin: 0 auto;
-}
+
 
 
 .banner{
@@ -709,7 +706,7 @@ main{
 }
 
 .contact-container {
-  max-width: 1200px;
+  max-width: 1100px;
   margin: 0 auto;
   display: flex;
   gap: 30px;
@@ -768,7 +765,7 @@ main{
   display: flex;
   flex-wrap: wrap;
   gap: 30px;
-  max-width: 1200px;
+  max-width: 1100px;
   margin: 0 auto;
 }
 
@@ -838,7 +835,7 @@ main{
   margin-top: 70px;
 }
 .section1content {
-    max-width: 1300px;
+    max-width: 1100px;
     margin: 0 auto;
     padding: 0px 20px;
     display: flex;
@@ -929,7 +926,7 @@ main{
 
 .accordion-section {
   padding: 60px 20px;
-  max-width: 1200px;
+  max-width: 1100px;
   margin: 0 auto;
   font-family: 'Poppins', sans-serif;
 }
