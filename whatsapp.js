@@ -7,10 +7,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
             event.preventDefault();
 
-            const message = "Hello Megamine Solutions Africa Limited, I would like to make an enquiry.";
+            const message = "Hello Jerijoy Freshpoint, I would like to make an enquiry about your products and services.";
 
             const whatsappURL =
-                `https://wa.me/233243132985?text=${encodeURIComponent(message)}`;
+                `https://wa.me/233556064674?text=${encodeURIComponent(message)}`;
 
             window.open(whatsappURL, "_blank");
 

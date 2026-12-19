@@ -663,7 +663,8 @@ a.contact-item:hover {
 
 .banner{
     height: 400px;
-    background-image: url("pics/chicken2.jpg");
+       background-image: linear-gradient(to left, rgba(16, 16, 16, 0.5), rgba(12, 12, 12, 0.3)),
+    url("pics/chicken3.jpg");
     background-repeat: no-repeat;
     background-size: cover;
     display: flex;
